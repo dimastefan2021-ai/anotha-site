@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../food-website-template"
+		},
+		{
+			"path": "../../ok-main_1"
+		},
+		{
+			"path": "../../Restoran"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ok-main_1"
+	}
+}
